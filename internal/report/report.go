@@ -14,8 +14,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/FugginOld/Unraid-pqcheck/internal/probe"
-	"github.com/FugginOld/Unraid-pqcheck/internal/rules"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/probe"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/rules"
 )
 
 // Summary counts results by status.
