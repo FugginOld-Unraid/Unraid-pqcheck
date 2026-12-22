@@ -20,12 +20,12 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/FugginOld/Unraid-pqcheck/internal/probe"
-	"github.com/FugginOld/Unraid-pqcheck/internal/report"
-	"github.com/FugginOld/Unraid-pqcheck/internal/rules"
-	"github.com/FugginOld/Unraid-pqcheck/internal/scan"
-	"github.com/FugginOld/Unraid-pqcheck/internal/target"
-	"github.com/FugginOld/Unraid-pqcheck/internal/web"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/probe"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/report"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/rules"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/scan"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/target"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/web"
 )
 
 // Set at build time with -ldflags "-X main.version=..." by the release

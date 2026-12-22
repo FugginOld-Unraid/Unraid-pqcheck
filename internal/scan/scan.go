@@ -10,9 +10,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/FugginOld/Unraid-pqcheck/internal/probe"
-	"github.com/FugginOld/Unraid-pqcheck/internal/rules"
-	"github.com/FugginOld/Unraid-pqcheck/internal/target"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/probe"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/rules"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/target"
 )
 
 // Options control a scan.
