@@ -8,9 +8,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/FugginOld/Unraid-pqcheck/internal/rules"
-	"github.com/FugginOld/Unraid-pqcheck/internal/scan"
-	"github.com/FugginOld/Unraid-pqcheck/internal/web"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/rules"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/scan"
+	"github.com/FugginOld-Unraid/Unraid-pqcheck/internal/web"
 )
 
 var version = "dev" // set with -ldflags "-X main.version=..."
