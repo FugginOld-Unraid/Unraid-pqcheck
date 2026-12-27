@@ -1,8 +1,11 @@
 package rules
 
 import (
+	"errors"
+	"io/fs"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 )
 
@@ -62,5 +65,25 @@ func TestLoadCustomFile(t *testing.T) {
 	}
 	if len(r.TLSGroups) != 0 {
 		t.Fatalf("tls_groups: got %d entries want 0", len(r.TLSGroups))
+	}
+}
+
+func TestLoadUnreadableFile(t *testing.T) {
+	missing := filepath.Join(t.TempDir(), "nope.json")
+	r, err := Load(missing)
+	if r != nil {
+		t.Fatal("want nil rules")
+	}
+	if !errors.Is(err, fs.ErrNotExist) {
+		t.Fatalf("got %v want fs.ErrNotExist", err)
+	}
+	if !strings.HasPrefix(err.Error(), "reading rules: ") {
+		t.Fatalf("got %q", err)
+	}
+
+	// A directory exists but cannot be read as a file.
+	r, err = Load(t.TempDir())
+	if r != nil || err == nil || !strings.HasPrefix(err.Error(), "reading rules: ") {
+		t.Fatalf("directory: got %v %v", r, err)
 	}
 }
